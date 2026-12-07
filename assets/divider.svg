@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 48" width="100%" role="img" aria-label="divider">
+<defs><filter id="g" x="-5%" y="-100%" width="110%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 24H330l12 0 8-14 10 30 10-38 10 28 8-6H1000" fill="none" stroke="#00e5ff" stroke-opacity=".18" stroke-width="2"/>
+<path d="M0 24H330l12 0 8-14 10 30 10-38 10 28 8-6H1000" fill="none" stroke="url(#l)" stroke-width="2.5" stroke-linecap="round" pathLength="1000" stroke-dasharray="160 840" filter="url(#g)">
+<animate attributeName="stroke-dashoffset" values="160;-1000" dur="3.2s" repeatCount="indefinite"/></path></svg>
