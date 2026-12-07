@@ -65,23 +65,10 @@ Hariprasaanth is an **Offensive Security Engineer** specializing in web, API, ne
 </tr>
 </table>
 
-## 🔭 Featured project
-
-<a href="https://github.com/Hari-prasaanth/argus">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hari-prasaanth&repo=argus&theme=tokyonight&hide_border=true&bg_color=0a1426" alt="Argus" width="60%"/>
-</a>
-
-> **Argus** — a local, dependency-free Nessus-style recon & scan console with evidence screenshots and numbered, copy-ready results.
-
-## 📊 GitHub stats
+## 📊 GitHub streak
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hari-prasaanth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a1426&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hari-prasaanth&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a1426" alt="languages"/>
-<br/>
 <img src="https://streak-stats.demolab.com?user=Hari-prasaanth&theme=tokyonight&hide_border=true&background=0a1426" alt="streak"/>
-<br/>
-<img src="https://github-profile-trophy.vercel.app/?username=Hari-prasaanth&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="trophies"/>
 </div>
 
 ## 🐍 Contribution snake
